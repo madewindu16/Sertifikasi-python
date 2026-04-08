@@ -1,0 +1,77 @@
+1. DATA AWAL
++----+----------+
+| id | angka    |
++----+----------+
+| 1  | dua      |
+| 2  | empat    |
+| 3  | delapan  |
+| 4  | lima     |
+| 5  | tujuh    |
+| 6  | satu     |
+| 7  | tiga     |
+| 8  | enam     |
+| 9  | sepuluh  |
+| 10 | sembilan |
++----+----------+
+
+2. HASIL UPDATE KE SIMBOL ANGKA
++----+-------+
+| id | angka |
++----+-------+
+| 1  | 2     |
+| 2  | 4     |
+| 3  | 8     |
+| 4  | 5     |
+| 5  | 7     |
+| 6  | 1     |
+| 7  | 3     |
+| 8  | 6     |
+| 9  | 10    |
+| 10 | 9     |
++----+-------+
+
+3. HASIL SORTING DAN CEK GANJIL/GENAP
++----+-------+--------+
+| id | angka | status |
++----+-------+--------+
+| 6  | 1     | Ganjil |
+| 1  | 2     | Genap  |
+| 7  | 3     | Ganjil |
+| 2  | 4     | Genap  |
+| 4  | 5     | Ganjil |
+| 8  | 6     | Genap  |
+| 5  | 7     | Ganjil |
+| 3  | 8     | Genap  |
+| 10 | 9     | Ganjil |
+| 9  | 10    | Genap  |
++----+-------+--------+
+
+4. HAPUS BILANGAN GANJIL
+Jumlah data terhapus: 5
+
+DATA SETELAH HAPUS
++----+-------+
+| id | angka |
++----+-------+
+| 1  | 2     |
+| 2  | 4     |
+| 8  | 6     |
+| 3  | 8     |
+| 9  | 10    |
++----+-------+
+
+DATA BERHASIL DIKEMBALIKAN KE KONDISI AWAL
++----+----------+
+| id | angka    |
++----+----------+
+| 1  | dua      |
+| 2  | empat    |
+| 3  | delapan  |
+| 4  | lima     |
+| 5  | tujuh    |
+| 6  | satu     |
+| 7  | tiga     |
+| 8  | enam     |
+| 9  | sepuluh  |
+| 10 | sembilan |
++----+----------+

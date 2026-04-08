@@ -1,0 +1,68 @@
+[
+  {
+    "bangun_datar": "Persegi",
+    "dimensi": {
+      "sisi": 5
+    },
+    "luas": 25,
+    "keliling": 20
+  },
+  {
+    "bangun_datar": "Persegi",
+    "dimensi": {
+      "sisi": 5.0
+    },
+    "luas": 25.0,
+    "keliling": 20.0
+  },
+  {
+    "bangun_datar": "Persegi",
+    "dimensi": {
+      "sisi": 14.0
+    },
+    "luas": 196.0,
+    "keliling": 56.0
+  },
+  {
+    "bangun_datar": "Persegi Panjang",
+    "dimensi": {
+      "panjang": 13.0,
+      "lebar": 7.0
+    },
+    "luas": 91.0,
+    "keliling": 40.0
+  },
+  {
+    "bangun_datar": "Segitiga Sama Sisi",
+    "dimensi": {
+      "sisi": 8.0
+    },
+    "luas": 27.71,
+    "keliling": 24.0
+  },
+  {
+    "bangun_datar": "Persegi",
+    "dimensi": {
+      "sisi": 45.0
+    },
+    "luas": 2025.0,
+    "keliling": 180.0
+  },
+  {
+    "bangun_datar": "Persegi Panjang",
+    "dimensi": {
+      "panjang": 13.0,
+      "lebar": 7.0
+    },
+    "luas": 91.0,
+    "keliling": 40.0
+  },
+  {
+    "bangun_datar": "Segitiga Sama Sisi",
+    "dimensi": {
+      "sisi": 8.0
+    },
+    "luas": 27.71,
+    "keliling": 24.0
+  }
+]
